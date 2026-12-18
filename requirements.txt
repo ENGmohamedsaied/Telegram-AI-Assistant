@@ -1,0 +1,7 @@
+python-telegram-bot
+groq
+tavily-python
+python-dotenv
+requests
+edge-tts
+aiohttp
